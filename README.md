@@ -12,14 +12,14 @@ Assistant basé sur un **graphe de connaissances du métabolisme**. Il s'appuie 
 
 ## Stack technique
 
-- **Java 17** et **Spring Boot 4** (Web MVC, Validation, Actuator)
+- **Java 21** et **Spring Boot 4** (Web MVC, Validation, Actuator)
 - **Spring Data Neo4j** pour l'accès au graphe
 - **Neo4j** (Community), lancé via Docker Compose
 - **Testcontainers** pour les tests d'intégration
 
 ## Démarrage rapide
 
-Prérequis : Java 17+ et Docker.
+Prérequis : Java 21+ et Docker.
 
 ```bash
 # 1. Configurer les variables d'environnement
